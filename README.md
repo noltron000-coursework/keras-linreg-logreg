@@ -1,3 +1,5 @@
+[![MIT License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE.md)
+
 # Keras Refresher
 Be sure to check out [Keras' Documentation][keras] before you start out!
 
